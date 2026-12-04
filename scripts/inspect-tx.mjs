@@ -1,0 +1,2 @@
+import {createClient,isSuccessful} from 'genlayer-js';import {studionet} from 'genlayer-js/chains';import {writeFileSync} from 'node:fs';
+const c=createClient({chain:studionet,endpoint:'https://studio.genlayer.com/api'});let hash=process.argv[2];let tx=await c.getTransaction({hash});console.log(JSON.stringify(tx,(_,v)=>typeof v==='bigint'?String(v):v,2));if(process.argv[3])writeFileSync(process.argv[3],JSON.stringify(tx,(_,v)=>typeof v==='bigint'?String(v):v,2));

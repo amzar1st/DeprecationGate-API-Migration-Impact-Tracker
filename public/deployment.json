@@ -1,0 +1,8 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "address": "0x22BD789270e8c794b223b8D906fB13e783460573",
+  "deploymentTx": "0x07db6754798a2984e4cc6bfd0bad0acfae2d90551665a7734f9b831769d7d5ea",
+  "sourceSha256": "2087756a5927276f0e6b94b1a00d644c3d512795c2accf6f8ccbe46993b1180b"
+}

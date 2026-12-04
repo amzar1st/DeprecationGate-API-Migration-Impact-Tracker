@@ -1,0 +1,15 @@
+{
+  "hash": "0x07db6754798a2984e4cc6bfd0bad0acfae2d90551665a7734f9b831769d7d5ea",
+  "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+  "address": "0x22BD789270e8c794b223b8D906fB13e783460573",
+  "status": "FINALIZED",
+  "execution": "FINISHED_WITH_RETURN",
+  "created_at": "2026-12-04T16:41:07.926327+00:00",
+  "votes": [
+    "AGREE",
+    "AGREE",
+    "IDLE",
+    "IDLE",
+    "AGREE"
+  ]
+}

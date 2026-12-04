@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-12-04T16:47:40.064Z",
+  "network": "studionet",
+  "chainId": 61999,
+  "address": "0x22BD789270e8c794b223b8D906fB13e783460573",
+  "deploymentTx": "0x07db6754798a2984e4cc6bfd0bad0acfae2d90551665a7734f9b831769d7d5ea",
+  "sourceSha256": "2087756a5927276f0e6b94b1a00d644c3d512795c2accf6f8ccbe46993b1180b",
+  "sourceMatches": true,
+  "deploymentFinalized": true,
+  "counts": {
+    "assessments": 1,
+    "integrations": 1
+  },
+  "assessments": [
+    {
+      "evidence": [
+        {
+          "excerpt": "Version 2026-03-10\n\nRemove deprecated rate property from rate limit endpoint The rate property has been deprecated since 2021 and duplicates information available in the resources.core property. To migrate, update your integration to read rate limit information from resources.core instead of rate.\n\nSee https://docs.github.com/rest/rate-limit for updated documentation.",
+          "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes"
+        }
+      ],
+      "evidence_sha256": "7074d593ae6ed3bf55731b3734e3ff1bfae48cef5163d72431252bb0ee976e27",
+      "id": "1",
+      "integration_id": "1",
+      "manifest": {
+        "components": [
+          {
+            "auth": "fine_grained_pat",
+            "id": "legacy-rate",
+            "method": "GET",
+            "path": "/rate_limit",
+            "usage": "Reads the top-level rate.limit and rate.remaining properties to pause jobs.",
+            "version": "2022-11-28"
+          },
+          {
+            "auth": "github_app",
+            "id": "repo-reader",
+            "method": "GET",
+            "path": "/repos/{owner}/{repo}",
+            "usage": "Reads only name and full_name, without beta media types.",
+            "version": "2022-11-28"
+          },
+          {
+            "auth": "unknown",
+            "id": "unknown-rate",
+            "method": "GET",
+            "path": "/rate_limit",
+            "usage": "The integration reads some rate-limit fields but which fields it consumes is unknown.",
+            "version": "unspecified"
+          }
+        ],
+        "name": "Studio Migration Review",
+        "provider": "github",
+        "target_version": "2026-03-10"
+      },
+      "manifest_sha256": "973835e718dfc18400c8b647b366534107cc47b764deb5c888e29fa43f6ac76f",
+      "owner": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "result": {
+        "components": [
+          {
+            "citations": [
+              {
+                "quote": "Version 2026-03-10\n\nRemove deprecated rate property from rate limit endpoint The rate property has been deprecated since 2021 and duplicates information available in the resources.core property. To migrate, update your integration to read rate limit information from resources.core instead of rate.",
+                "source": 0
+              }
+            ],
+            "deadline": "NOT_DOCUMENTED",
+            "id": "legacy-rate",
+            "reason": "For GET /rate_limit migrating from 2022-11-28 to 2026-03-10, the documented removal of the top-level rate property affects the consumed rate.limit and rate.remaining fields. Update these reads to resources.core.limit and resources.core.remaining. The supplied excerpt does not document a fine_grained_pat authentication change or an applicable migration deadline.",
+            "verdict": "ACTION_REQUIRED"
+          },
+          {
+            "citations": [
+              {
+                "quote": "Version 2026-03-10\n\nRemove deprecated rate property from rate limit endpoint",
+                "source": 0
+              }
+            ],
+            "deadline": "NOT_DOCUMENTED",
+            "id": "repo-reader",
+            "reason": "For GET /repos/{owner}/{repo} migrating from 2022-11-28 to 2026-03-10 using github_app authentication and consuming only name and full_name without beta media types, the supplied excerpt documents only removal of rate from the rate limit endpoint. It documents no change to this endpoint, its consumed fields, or its authentication, so no migration action is identified within the supplied documentation.",
+            "verdict": "NO_DOCUMENTED_IMPACT"
+          },
+          {
+            "citations": [
+              {
+                "quote": "Version 2026-03-10\n\nRemove deprecated rate property from rate limit endpoint The rate property has been deprecated since 2021 and duplicates information available in the resources.core property. To migrate, update your integration to read rate limit information from resources.core instead of rate.",
+                "source": 0
+              }
+            ],
+            "deadline": "NOT_DOCUMENTED",
+            "id": "unknown-rate",
+            "reason": "For GET /rate_limit targeting 2026-03-10, removal of rate requires migrating any reads of that property to resources.core. However, the current API version is unspecified and the consumed rate-limit fields are unknown, so the supplied evidence cannot establish whether this component requires that migration or already satisfies it. Authentication is also unknown, and the excerpt provides no authentication requirements or applicable deadline.",
+            "verdict": "INSUFFICIENT_EVIDENCE"
+          }
+        ],
+        "verdict": "ACTION_REQUIRED"
+      },
+      "scope": "Supplied excerpts only; integration testing still required",
+      "source_sha256": [
+        "2e55c99dd35f619a2c7fab4fe1c3a0bec7d6a15826ce0b03d56f9f17afe15662"
+      ]
+    }
+  ]
+}

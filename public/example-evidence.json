@@ -1,0 +1,6 @@
+[
+  {
+    "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+    "excerpt": "Version 2026-03-10 Remove deprecated rate property from rate limit endpoint The rate property has been deprecated since 2021 and duplicates information available in the resources.core property. To migrate, update your integration to read rate limit information from resources.core instead of rate. See https://docs.github.com/rest/rate-limit for updated documentation."
+  }
+]

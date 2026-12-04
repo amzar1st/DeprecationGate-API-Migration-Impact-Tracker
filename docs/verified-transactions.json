@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-04T16:49:38.075Z",
+  "items": [
+    {
+      "hash": "0x07db6754798a2984e4cc6bfd0bad0acfae2d90551665a7734f9b831769d7d5ea",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "successful": true,
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x22BD789270e8c794b223b8D906fB13e783460573",
+      "created_at": "2026-12-04T16:41:07.926327+00:00",
+      "result": "null",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      },
+      "rounds": "0"
+    },
+    {
+      "hash": "0xf098e288e6a6aaa2b2dbef4550734d496346f2f92b76a962d3fce0a69ab01fbb",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "successful": true,
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x22BD789270e8c794b223b8D906fB13e783460573",
+      "created_at": "2026-12-04T16:41:38.071463+00:00",
+      "result": "\"1\"",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      },
+      "rounds": "0"
+    },
+    {
+      "hash": "0xe863fcad908972c280506bf4c0755dd3e2f87c10a5a255055979369dbdf2ef1b",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "successful": true,
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x22BD789270e8c794b223b8D906fB13e783460573",
+      "created_at": "2026-12-04T16:44:29.469882+00:00",
+      "result": "\"1\"",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "disagree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "disagree"
+      },
+      "rounds": "0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Release Operations",
+  "provider": "github",
+  "target_version": "2026-03-10",
+  "components": [
+    {"id":"rate-monitor","method":"GET","path":"/rate_limit","version":"2022-11-28","auth":"fine_grained_pat","usage":"Reads the top-level rate.limit and rate.remaining response properties to pause background jobs."},
+    {"id":"repo-reader","method":"GET","path":"/repos/{owner}/{repo}","version":"2022-11-28","auth":"github_app","usage":"Reads only name and full_name. Does not consume any rate limit response or deprecated beta media type."}
+  ]
+}
